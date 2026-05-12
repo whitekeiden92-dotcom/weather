@@ -50,4 +50,4 @@ searchForm.addEventListener("submit", function (event) {
     }
 });
 
-getWeather("Nairobi");
+getWeather("Nairobi"); 
